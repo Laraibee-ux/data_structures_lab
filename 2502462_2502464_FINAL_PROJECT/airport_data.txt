@@ -1,0 +1,68 @@
+N|1013
+A|KHI|Jinnah International|Karachi|Pakistan|24.9|67.16
+A|LHE|Allama Iqbal International|Lahore|Pakistan|31.52|74.4
+A|ISB|Islamabad International|Islamabad|Pakistan|33.55|72.83
+A|PEW|Bacha Khan International|Peshawar|Pakistan|33.99|71.51
+A|UET|Quetta International|Quetta|Pakistan|30.25|66.94
+A|MUX|Multan International|Multan|Pakistan|30.2|71.42
+A|GWD|Gwadar International|Gwadar|Pakistan|25.23|62.33
+A|DXB|Dubai International|Dubai|UAE|25.25|55.36
+A|DOH|Hamad International|Doha|Qatar|25.27|51.61
+A|JED|King Abdulaziz International|Jeddah|Saudi Arabia|21.68|39.16
+A|IST|Istanbul Airport|Istanbul|Turkey|41.26|28.74
+A|LHR|Heathrow Airport|London|United Kingdom|51.47|-0.45
+A|JFK|John F. Kennedy International|New York|USA|40.64|-73.78
+A|BKK|Suvarnabhumi Airport|Bangkok|Thailand|13.69|100.75
+A|KUL|Kuala Lumpur International|Kuala Lumpur|Malaysia|2.75|101.71
+A|PEK|Beijing Capital International|Beijing|China|40.08|116.58
+R|KHI|LHE
+R|KHI|ISB
+R|KHI|UET
+R|KHI|GWD
+R|KHI|MUX
+R|KHI|DXB
+R|KHI|BKK
+R|KHI|JED
+R|LHE|ISB
+R|LHE|MUX
+R|LHE|DXB
+R|LHE|BKK
+R|ISB|PEW
+R|ISB|UET
+R|ISB|DOH
+R|ISB|PEK
+R|ISB|IST
+R|PEW|DXB
+R|DXB|LHR
+R|DXB|JED
+R|DOH|LHR
+R|DOH|JFK
+R|IST|LHR
+R|LHR|JFK
+R|BKK|KUL
+R|BKK|PEK
+F|PK-785|ISB|IST|13:05|B2|30|Departed
+F|PK-370|KHI|ISB|17:00|A1|6|Landed
+P|TK1004|Sana Tariq|GH4567890|PK-370|1A|Booked
+P|TK1005|Usman Raza|IJ5678901|PK-370|1B|Booked
+P|TK1006|Mariam Noor|KL6789012|PK-370|1C|Booked
+P|TK1007|Zain Malik|MN7890123|PK-370|1D|Booked
+P|TK1008|Hira Shah|OP8901234|PK-370|1E|Booked
+P|TK1009|Fahad Iqbal|QR9012345|PK-370|1F|Booked
+P|TK1010|Noor Fatima|ST0123456|PK-370||Waitlist
+F|PK-205|ISB|DXB|11:15|B1|30|Landed
+F|EK-615|DXB|LHR|02:40|C4|36|Landed
+F|PK-301|KHI|LHE|09:30|A2|30|Departed
+P|TK1001|Ayesha Khan|AB1234567|PK-301|1A|Booked
+P|TK1002|Bilal Ahmed|CD2345678|PK-301|1B|Booked
+P|TK1003|Hamza Ali|EF3456789|PK-301|1C|Booked
+F|PK-601|LHE|MUX|15:30|A3|24|Scheduled
+F|PK-501|KHI|GWD|07:45|A4|18|Delayed
+P|TK1012|Laraib Fatima|ABS89283|PK-501|1A|Booked
+F|QR-633|ISB|DOH|03:55|B3|30|Scheduled
+P|TK1011|Imran Qureshi|UV1122334|QR-633|1A|Boarded
+F|PK-852|ISB|PEK|18:20|A5|30|Departed
+F|SV-701|KHI|JED|21:10|D3|30|Scheduled
+F|QR-701|DOH|JFK|08:10|C1|36|Landed
+F|TG-508|KHI|BKK|23:45|D1|30|Departed
+Y|PK-501|TAKEOFF|3|6
